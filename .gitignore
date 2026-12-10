@@ -1,0 +1,7 @@
+*.test
+/bin/
+/orphan-acceptance-root/
+/orphan-acceptance
+/tmp-lsmorphan-*
+coverage.out
+*.out
