@@ -1,0 +1,30 @@
+{
+  "migration_id": "20261211-final",
+  "objects": {
+    "source_count": 12500000,
+    "target_count": 12500000,
+    "verified_count": 12500000,
+    "lost_count": 0
+  },
+  "writes": {
+    "acknowledged_count": 95000,
+    "source_verified_count": 95000,
+    "target_verified_count": 95000,
+    "lost_acknowledged_count": 0
+  },
+  "reads": {
+    "total_count": 2000000,
+    "wrong_version_count": 0
+  },
+  "switch": {
+    "p100_ms": 4200
+  },
+  "copy_1gib": {
+    "size_bytes": 1073741824,
+    "p99_ms": 18000,
+    "baseline_p99_ms": 14000
+  },
+  "bandwidth": {
+    "foreground_reserve_ratio": 0.2
+  }
+}
