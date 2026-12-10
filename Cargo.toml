@@ -1,0 +1,17 @@
+[package]
+name = "version-store"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "version_store"
+path = "src/lib.rs"
+
+[[bin]]
+name = "verify"
+path = "src/bin/verify.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
