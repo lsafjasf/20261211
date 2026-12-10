@@ -1,0 +1,385 @@
+{
+  "schema": "dynamic-prefetch-benchmark/v1",
+  "generated_at_utc": "2026-12-10T16:52:15.352526+00:00",
+  "quick": false,
+  "workload": {
+    "load_arrival_rate_per_s": 2400,
+    "phases_ms": [
+      {
+        "name": "normal",
+        "start_ms": 0,
+        "end_ms": 6000,
+        "upstream_latency_range_ms": [
+          6.0,
+          20.0
+        ]
+      },
+      {
+        "name": "high",
+        "start_ms": 6000,
+        "end_ms": 22000,
+        "upstream_latency_range_ms": [
+          45.0,
+          88.0
+        ]
+      },
+      {
+        "name": "recovery",
+        "start_ms": 22000,
+        "end_ms": 30000,
+        "upstream_latency_range_ms": [
+          6.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  "scenarios": {
+    "adaptive_load": {
+      "policy": "adaptive",
+      "seed": 20261211,
+      "counters": {
+        "initial_backlog": 0,
+        "acked": 71999,
+        "ack_losses": 0,
+        "handler_failures": 0,
+        "duplicate_deliveries": 0,
+        "ledger_duplicate_suppressed": 0,
+        "ledger_size": 71999,
+        "broker_remaining": 0
+      },
+      "overall": {
+        "delivery_attempts": 71999,
+        "completed": 71999,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 48.0,
+        "delivery_p99_ms": 87.0,
+        "upstream_p99_ms": 87.14063604479122,
+        "unacked_max": 176,
+        "unacked_avg": 103.99667221297837,
+        "high_window_unacked_avg": 163.54545454545453,
+        "target_min": 300,
+        "target_avg": 626.1530782029951,
+        "rss_peak_bytes": 58490880
+      },
+      "normal": {
+        "delivery_attempts": 14399,
+        "completed": 14363,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 13.0,
+        "delivery_p99_ms": 20.0,
+        "upstream_p99_ms": 19.86587995298715,
+        "unacked_max": 42,
+        "unacked_avg": 35.175,
+        "high_window_unacked_avg": 0.0,
+        "target_min": 1000,
+        "target_avg": 1000.0,
+        "rss_peak_bytes": 30257152
+      },
+      "high": {
+        "delivery_attempts": 38400,
+        "completed": 38269,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 67.0,
+        "delivery_p99_ms": 88.0,
+        "upstream_p99_ms": 87.54147512608704,
+        "unacked_max": 176,
+        "unacked_avg": 163.61875,
+        "high_window_unacked_avg": 164.18354430379748,
+        "target_min": 300,
+        "target_avg": 306.565625,
+        "rss_peak_bytes": 49397760
+      },
+      "recovery": {
+        "delivery_attempts": 19200,
+        "completed": 19329,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 13.0,
+        "delivery_p99_ms": 20.0,
+        "upstream_p99_ms": 19.869978854801353,
+        "unacked_max": 163,
+        "unacked_avg": 36.79375,
+        "high_window_unacked_avg": 96.33333333333333,
+        "target_min": 300,
+        "target_avg": 982.60625,
+        "rss_peak_bytes": 57982976
+      },
+      "control": {
+        "base_budget": 1000,
+        "normal_unacked_avg": 35.47666666666667,
+        "high_target_min": 300,
+        "high_target_final": 300,
+        "high_target_avg": 305.6425,
+        "high_unacked_avg": 163.60875,
+        "high_unacked_max": 179,
+        "high_settled_unacked_avg": 164.05548387096775,
+        "high_settled_unacked_max": 179,
+        "normal_settled_unacked_avg": 35.610344827586204,
+        "high_settled_reduction_vs_normal": -3.606961394652915,
+        "target_reduction_vs_base": 0.7
+      },
+      "derived": {
+        "high_phase_duration_s": 16.0,
+        "high_throughput_per_s": 2391.8125,
+        "overall_throughput_per_s": 2399.9666666666667,
+        "scenario": "adaptive_load"
+      }
+    },
+    "static_load": {
+      "policy": "static",
+      "seed": 20261211,
+      "counters": {
+        "initial_backlog": 0,
+        "acked": 71999,
+        "ack_losses": 2,
+        "handler_failures": 0,
+        "duplicate_deliveries": 2,
+        "ledger_duplicate_suppressed": 2,
+        "ledger_size": 71999,
+        "broker_remaining": 0
+      },
+      "overall": {
+        "delivery_attempts": 72001,
+        "completed": 72001,
+        "duplicate_deliveries": 2,
+        "duplicate_rate": 2.7777391980666935e-05,
+        "delivery_p50_ms": 48.0,
+        "delivery_p99_ms": 87.0,
+        "upstream_p99_ms": 87.24888181855262,
+        "unacked_max": 176,
+        "unacked_avg": 103.80865224625624,
+        "high_window_unacked_avg": 0.0,
+        "target_min": 1000,
+        "target_avg": 1000.0,
+        "rss_peak_bytes": 58679296
+      },
+      "normal": {
+        "delivery_attempts": 14400,
+        "completed": 14363,
+        "duplicate_deliveries": 1,
+        "duplicate_rate": 6.944444444444444e-05,
+        "delivery_p50_ms": 13.0,
+        "delivery_p99_ms": 20.0,
+        "upstream_p99_ms": 19.8627511573078,
+        "unacked_max": 41,
+        "unacked_avg": 35.53333333333333,
+        "high_window_unacked_avg": 0.0,
+        "target_min": 1000,
+        "target_avg": 1000.0,
+        "rss_peak_bytes": 45912064
+      },
+      "high": {
+        "delivery_attempts": 38401,
+        "completed": 38276,
+        "duplicate_deliveries": 1,
+        "duplicate_rate": 2.6040988515924066e-05,
+        "delivery_p50_ms": 66.0,
+        "delivery_p99_ms": 88.0,
+        "upstream_p99_ms": 87.60987214447854,
+        "unacked_max": 176,
+        "unacked_avg": 163.265625,
+        "high_window_unacked_avg": 0.0,
+        "target_min": 1000,
+        "target_avg": 1000.0,
+        "rss_peak_bytes": 49790976
+      },
+      "recovery": {
+        "delivery_attempts": 19200,
+        "completed": 19322,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 13.0,
+        "delivery_p99_ms": 20.0,
+        "upstream_p99_ms": 19.84038285354,
+        "unacked_max": 159,
+        "unacked_avg": 36.5375,
+        "high_window_unacked_avg": 0.0,
+        "target_min": 1000,
+        "target_avg": 1000.0,
+        "rss_peak_bytes": 58179584
+      },
+      "control": {
+        "base_budget": 1000,
+        "normal_unacked_avg": 35.36333333333334,
+        "high_target_min": 1000,
+        "high_target_final": 1000,
+        "high_target_avg": 1000,
+        "high_unacked_avg": 163.6525,
+        "high_unacked_max": 177,
+        "high_settled_unacked_avg": 164.09290322580645,
+        "high_settled_unacked_max": 177,
+        "normal_settled_unacked_avg": 35.48275862068966,
+        "high_settled_reduction_vs_normal": -3.6245813348380826,
+        "target_reduction_vs_base": 0.0
+      },
+      "derived": {
+        "high_phase_duration_s": 16.0,
+        "high_throughput_per_s": 2392.25,
+        "overall_throughput_per_s": 2400.0333333333333,
+        "scenario": "static_load"
+      }
+    },
+    "budget_stress": {
+      "policy": "adaptive",
+      "seed": 20261211,
+      "counters": {
+        "initial_backlog": 200000,
+        "acked": 200000,
+        "ack_losses": 2,
+        "handler_failures": 0,
+        "duplicate_deliveries": 2,
+        "ledger_duplicate_suppressed": 2,
+        "ledger_size": 200000,
+        "broker_remaining": 0
+      },
+      "overall": {
+        "delivery_attempts": 200002,
+        "completed": 200002,
+        "duplicate_deliveries": 2,
+        "duplicate_rate": 9.99990000099999e-06,
+        "delivery_p50_ms": 87.0,
+        "delivery_p99_ms": 98.0,
+        "upstream_p99_ms": 86.77022538746292,
+        "unacked_max": 996,
+        "unacked_avg": 557.3,
+        "high_window_unacked_avg": 295.89375,
+        "target_min": 300,
+        "target_avg": 625.9283333333333,
+        "rss_peak_bytes": 123625472
+      },
+      "normal": {
+        "delivery_attempts": 64998,
+        "completed": 63998,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 91.0,
+        "delivery_p99_ms": 98.0,
+        "upstream_p99_ms": 19.86290072971629,
+        "unacked_max": 996,
+        "unacked_avg": 981.1833333333333,
+        "high_window_unacked_avg": 0.0,
+        "target_min": 997,
+        "target_avg": 999.975,
+        "rss_peak_bytes": 77635584
+      },
+      "high": {
+        "delivery_attempts": 69090,
+        "completed": 69790,
+        "duplicate_deliveries": 0,
+        "duplicate_rate": 0.0,
+        "delivery_p50_ms": 67.0,
+        "delivery_p99_ms": 90.0,
+        "upstream_p99_ms": 87.58772033127575,
+        "unacked_max": 988,
+        "unacked_avg": 299.728125,
+        "high_window_unacked_avg": 295.91509433962267,
+        "target_min": 300,
+        "target_avg": 303.459375,
+        "rss_peak_bytes": 99880960
+      },
+      "recovery": {
+        "delivery_attempts": 65914,
+        "completed": 66214,
+        "duplicate_deliveries": 2,
+        "duplicate_rate": 3.0342567588069303e-05,
+        "delivery_p50_ms": 90.0,
+        "delivery_p99_ms": 98.0,
+        "upstream_p99_ms": 19.861164281395464,
+        "unacked_max": 996,
+        "unacked_avg": 754.53125,
+        "high_window_unacked_avg": 292.5,
+        "target_min": 300,
+        "target_avg": 990.33125,
+        "rss_peak_bytes": 123625472
+      },
+      "control": {
+        "base_budget": 1000,
+        "normal_unacked_avg": 986.1533333333333,
+        "high_target_min": 300,
+        "high_target_final": 300,
+        "high_target_avg": 302.655,
+        "high_unacked_avg": 299.0575,
+        "high_unacked_max": 988,
+        "high_settled_unacked_avg": 295.53548387096777,
+        "high_settled_unacked_max": 300,
+        "normal_settled_unacked_avg": 989.448275862069,
+        "high_settled_reduction_vs_normal": 0.701312851737016,
+        "target_reduction_vs_base": 0.7
+      },
+      "derived": {
+        "high_phase_duration_s": 16.0,
+        "high_throughput_per_s": 4361.875,
+        "overall_throughput_per_s": 6666.733333333334,
+        "scenario": "budget_stress"
+      }
+    }
+  },
+  "summary": {
+    "adaptive_high_throughput_per_s": 2391.8125,
+    "static_high_throughput_per_s": 2392.25,
+    "throughput_ratio_adaptive_vs_static": 0.9998171177761521
+  },
+  "checks": [
+    {
+      "name": "delivery_p99_ms",
+      "ok": true,
+      "actual": 88.0,
+      "limit": "<= 120 ms",
+      "detail": "high-latency window p99=88.0 ms"
+    },
+    {
+      "name": "duplicate_delivery_rate",
+      "ok": true,
+      "actual": 9.99990000099999e-06,
+      "limit": "< 0.0100%",
+      "detail": "max adaptive-scenario duplicate rate=0.001000%"
+    },
+    {
+      "name": "rss_peak_bytes",
+      "ok": true,
+      "actual": 123625472,
+      "limit": "<= 384 MiB",
+      "detail": "all benchmark scenarios RSS peak=117 MiB"
+    },
+    {
+      "name": "throughput_ratio",
+      "ok": true,
+      "actual": 0.9998171177761521,
+      "limit": ">= 90% of static baseline",
+      "detail": "adaptive/static high-window throughput ratio=0.9998"
+    },
+    {
+      "name": "prefetch_budget_reduction",
+      "ok": true,
+      "actual": 0.7,
+      "limit": ">= 70%",
+      "detail": "high-latency target budget reduction=70.00%"
+    },
+    {
+      "name": "settled_unacked_reduction",
+      "ok": true,
+      "actual": 0.701312851737016,
+      "limit": ">= 70% in settled window",
+      "detail": "settled unacked reduction vs normal=70.13%"
+    },
+    {
+      "name": "settled_unacked_cap",
+      "ok": true,
+      "actual": 300,
+      "limit": "<= 301.0 settled unacked",
+      "detail": "settled high-window unacked max=300"
+    },
+    {
+      "name": "static_baseline_observed",
+      "ok": true,
+      "actual": 88.0,
+      "limit": "static baseline must produce a measurable p99",
+      "detail": "static high-window p99=88.0 ms"
+    }
+  ],
+  "passed": true
+}
