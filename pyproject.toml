@@ -1,0 +1,12 @@
+[project]
+name = "lease-scheduler"
+version = "0.1.0"
+description = "Windowed, idempotent lease scheduler for offline task migration"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+lease-scheduler = "lease_scheduler.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lease_scheduler*"]
