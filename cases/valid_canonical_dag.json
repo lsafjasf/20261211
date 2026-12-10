@@ -1,0 +1,5 @@
+{
+  "schema": "dependency-graph/v1",
+  "nodes": ["a", "b", "c", "d"],
+  "edges": [["a", "b"], ["b", "c"], ["a", "d"], ["d", "c"]]
+}

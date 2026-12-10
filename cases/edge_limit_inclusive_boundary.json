@@ -1,0 +1,5 @@
+{
+  "nodes": ["a", "b"],
+  "edges": [["a", "b"]],
+  "edge_limit": 1
+}

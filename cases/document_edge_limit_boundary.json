@@ -1,0 +1,5 @@
+{
+  "nodes": ["a", "b", "c"],
+  "edges": [{"source": "a", "target": "b"}, {"source": "b", "target": "c"}],
+  "limits": {"max_edges": 2}
+}

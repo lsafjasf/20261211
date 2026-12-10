@@ -1,0 +1,8 @@
+{
+  "vertices": [{"id": "a"}, {"id": "b"}, {"id": "c"}],
+  "links": [
+    {"source": "a", "target": "b", "type": "depends_on"},
+    {"from": "b", "to": "c"},
+    {"src": "a", "dst": "c"}
+  ]
+}
