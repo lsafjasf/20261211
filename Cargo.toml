@@ -1,0 +1,10 @@
+[package]
+name = "nested-codec"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[profile.release]
+debug-assertions = false
+overflow-checks = false
