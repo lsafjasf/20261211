@@ -1,0 +1,161 @@
+{
+  "generatedAt": "2026-12-10T17:44:27.698Z",
+  "limits": {
+    "p99Ms": 80,
+    "throughputRatio": 0.75,
+    "longJobDelayMs": 30000,
+    "timerLatenessWarnMs": 250
+  },
+  "workload": {
+    "durationMs": 2500,
+    "baseRatePerSec": 4000,
+    "burstMultiplier": 2,
+    "backgroundJobs": 30,
+    "chunksPerJob": 80,
+    "timerIntervalMs": 20
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "baseline": {
+        "p99Ms": 95.79698400000007,
+        "p50Ms": 9.734639000000016,
+        "throughputPerSec": 7996.066287213609,
+        "starvationCount": 0,
+        "longJobFirstDelayMs": 84.59853599999997,
+        "timerFires": 121,
+        "timerExpectedFires": 124,
+        "timerMissed": 3,
+        "timerMaxLatenessMs": 66.09167399999978,
+        "errors": 0,
+        "completed": 20000,
+        "backgroundCompleted": 1680,
+        "backgroundSubmitted": 1680
+      },
+      "isolated": {
+        "p99Ms": 0.27373199999965436,
+        "p50Ms": 0.06419800000003306,
+        "throughputPerSec": 7998.334481216306,
+        "starvationCount": 0,
+        "longJobFirstDelayMs": 0.2749079999998685,
+        "timerFires": 124,
+        "timerExpectedFires": 124,
+        "timerMissed": 0,
+        "timerMaxLatenessMs": 16.472246999999697,
+        "errors": 0,
+        "completed": 20000,
+        "backgroundCompleted": 1680,
+        "backgroundSubmitted": 1680
+      }
+    },
+    {
+      "round": 2,
+      "baseline": {
+        "p99Ms": 5.25897200000054,
+        "p50Ms": 0.0672469999999521,
+        "throughputPerSec": 7997.404739795157,
+        "starvationCount": 0,
+        "longJobFirstDelayMs": 0.08941400000003341,
+        "timerFires": 124,
+        "timerExpectedFires": 124,
+        "timerMissed": 0,
+        "timerMaxLatenessMs": 14.797996999999668,
+        "errors": 0,
+        "completed": 20000,
+        "backgroundCompleted": 1680,
+        "backgroundSubmitted": 1680
+      },
+      "isolated": {
+        "p99Ms": 0.23653999999987718,
+        "p50Ms": 0.0608539999993809,
+        "throughputPerSec": 7999.417517613803,
+        "starvationCount": 0,
+        "longJobFirstDelayMs": 0.16707700000006298,
+        "timerFires": 124,
+        "timerExpectedFires": 124,
+        "timerMissed": 0,
+        "timerMaxLatenessMs": 3.0748940000012226,
+        "errors": 0,
+        "completed": 20000,
+        "backgroundCompleted": 1680,
+        "backgroundSubmitted": 1680
+      }
+    },
+    {
+      "round": 3,
+      "baseline": {
+        "p99Ms": 0.3261400000010326,
+        "p50Ms": 0.06186600000000908,
+        "throughputPerSec": 8000.802717336311,
+        "starvationCount": 0,
+        "longJobFirstDelayMs": 0.11473200000000361,
+        "timerFires": 124,
+        "timerExpectedFires": 124,
+        "timerMissed": 0,
+        "timerMaxLatenessMs": 10.290211000001364,
+        "errors": 0,
+        "completed": 20000,
+        "backgroundCompleted": 1680,
+        "backgroundSubmitted": 1680
+      },
+      "isolated": {
+        "p99Ms": 0.23971699999856355,
+        "p50Ms": 0.060567999998966116,
+        "throughputPerSec": 7999.593031903934,
+        "starvationCount": 0,
+        "longJobFirstDelayMs": 0.661126000000877,
+        "timerFires": 124,
+        "timerExpectedFires": 124,
+        "timerMissed": 0,
+        "timerMaxLatenessMs": 13.628912000000128,
+        "errors": 0,
+        "completed": 20000,
+        "backgroundCompleted": 1680,
+        "backgroundSubmitted": 1680
+      }
+    }
+  ],
+  "summary": {
+    "baselineThroughputPerSec": 7997.404739795157,
+    "isolatedThroughputPerSec": 7999.417517613803,
+    "throughputRatio": 1.0002516788738516,
+    "p99Ms": 0.27373199999965436,
+    "starvationCount": 0,
+    "longJobFirstDelayMs": 0.661126000000877,
+    "timerMissed": 0,
+    "timerMaxLatenessMs": 16.472246999999697,
+    "errors": 0,
+    "checks": [
+      {
+        "name": "两倍突发短请求 p99 <= 80 ms",
+        "pass": true,
+        "detail": "(0.274 ms / limit 80 ms)"
+      },
+      {
+        "name": "后台饥饿次数为零",
+        "pass": true,
+        "detail": "(actual=0, expected=0)"
+      },
+      {
+        "name": "隔离模式总吞吐 >= FIFO 基线 75%",
+        "pass": true,
+        "detail": "(1.000 / minimum 0.75)"
+      },
+      {
+        "name": "长任务首次分片延后 <= 30 s",
+        "pass": true,
+        "detail": "(0.661 ms / limit 30000 ms)"
+      },
+      {
+        "name": "定时回调零漏执行且无错误",
+        "pass": true,
+        "detail": "(missed=0, errors=0)"
+      },
+      {
+        "name": "场景任务无异常",
+        "pass": true,
+        "detail": "(errors=0)"
+      }
+    ]
+  }
+}

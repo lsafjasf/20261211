@@ -1,0 +1,15 @@
+{
+  "name": "priority-isolation",
+  "version": "1.0.0",
+  "description": "Shared event-loop priority isolation for interactive vs background work",
+  "type": "module",
+  "main": "lib/index.js",
+  "scripts": {
+    "bench": "node bench/run-benchmark.js",
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
