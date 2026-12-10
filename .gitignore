@@ -1,0 +1,8 @@
+/walbench-data/
+/.walbench-data/
+/.gotmp/
+/vendor/
+*.log
+*.test
+/walbench
+/cmd/walbench/walbench
