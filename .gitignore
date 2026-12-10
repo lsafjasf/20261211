@@ -1,0 +1,7 @@
+/walfence-check
+/walfence-check.exe
+*.test
+*.out
+/artifacts/*-data/
+/artifacts/manual-check-data/
+.generation.json.tmp
