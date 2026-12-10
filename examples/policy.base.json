@@ -1,0 +1,15 @@
+{
+  "retention": {
+    "daily_days": 30,
+    "weekly_weeks": 12,
+    "monthly_months": 12,
+    "yearly_years": 7,
+    "immutable_lock": true
+  },
+  "verification": {
+    "checksum_algo": "sha256",
+    "full_check_ratio": 1.0,
+    "frequency": "per_recovery_point",
+    "restore_drill_weekly": 1
+  }
+}
