@@ -1,0 +1,9 @@
+[package]
+name = "cursor-chain"
+version = "0.1.0"
+edition = "2021"
+description = "二进制游标链解析器：快速模式与严格模式（回环/越界/缺失终点检测）"
+
+[profile.release]
+lto = true
+codegen-units = 1
