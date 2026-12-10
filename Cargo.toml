@@ -1,0 +1,20 @@
+[package]
+name = "versioned-ext-frame"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Bounded, version-aware binary record framing with skippable extensions"
+publish = false
+
+[lib]
+name = "vex_frame"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vexbench"
+path = "src/bin/vexbench.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
