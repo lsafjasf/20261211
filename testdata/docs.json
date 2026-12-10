@@ -1,0 +1,14 @@
+[
+  {"id": "doc-001", "text": "distributed search service with inverted index"},
+  {"id": "doc-002", "text": "incremental index build and immutable snapshots"},
+  {"id": "doc-003", "text": "traffic rollout with deterministic request routing"},
+  {"id": "doc-004", "text": "low latency query execution and tail latency monitoring"},
+  {"id": "doc-005", "text": "read only rollback window for the previous index view"},
+  {"id": "doc-006", "text": "batch traffic shifting between two search views"},
+  {"id": "doc-007", "text": "query result equivalence across index generations"},
+  {"id": "doc-008", "text": "storage budget for dual serving index views"},
+  {"id": "doc-009", "text": "p99 latency guard automatically rolls back a failing ramp"},
+  {"id": "doc-010", "text": "request id based stable traffic buckets"},
+  {"id": "doc-011", "text": "retention timer keeps the old view available"},
+  {"id": "doc-012", "text": "search infrastructure and retrieval service operations"}
+]
